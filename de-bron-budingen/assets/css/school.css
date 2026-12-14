@@ -1,0 +1,14 @@
+/* De Bron BaO – Budingen — schoolspecifiek. Laadt na aura-base.css. */
+:root{ /* eigen accenten, indien nodig */ }
+body{background:var(--wit)}          /* of var(--warmwit) zoals de oudere build */
+.brand img{height:46px;width:auto}   /* woordmerk in de header */
+@media (max-width:860px){.brand img{height:38px}}
+
+/* Teamkaarten: lange e-mailadressen mogen afbreken i.p.v. de kaart te verbreden */
+.team__item{min-width:0}
+.team__item a{white-space:normal;overflow-wrap:anywhere;font-weight:600;color:inherit}
+/* De enige echte foto is klein (350 px): niet groter tonen dan hij is */
+.foto--klein{max-width:340px;aspect-ratio:340/223;justify-self:end}
+/* Hero zonder beeld: één kolom, titel mag breder */
+.hero--warm .hero-grid{grid-template-columns:1fr}
+.hero--warm .hero-copy{max-width:46rem}
